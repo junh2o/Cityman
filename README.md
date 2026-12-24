@@ -1,7 +1,7 @@
 # 도시남 귀촌생활 · 번호별 쿠팡 파트너스 링크판
 
 유튜브 `도시남 귀촌생활`(@do1daddy) 채널 프로필 링크용 정적 페이지입니다.
-GitHub Pages로 배포되며, 주소는 `https://junh2o.github.io/do1daddy-links/` 입니다.
+GitHub 저장소는 `junh2o/Cityman`, GitHub Pages 주소는 `https://junh2o.github.io/Cityman/` 입니다.
 
 ## 구성
 
@@ -44,4 +44,4 @@ python3 -m http.server 8765
 
 ## 배포 (GitHub Pages)
 
-저장소 `junh2o/do1daddy-links` → Settings → Pages → Source: `Deploy from a branch` → Branch `main` / `/ (root)` → Save.
+저장소 `junh2o/Cityman` → Settings → Pages → Source: `Deploy from a branch` → Branch `main` / `/ (root)` → Save.
